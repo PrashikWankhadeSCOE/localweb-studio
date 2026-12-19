@@ -1,0 +1,115 @@
+
+/* ========================================
+   IRONCORE FITNESS - TESTIMONIALS
+======================================== */
+
+.gym-testimonials {
+    background: var(--gym-black);
+}
+
+.gym-testimonials-heading {
+    max-width: 650px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.gym-testimonials-heading h2 {
+    margin-bottom: 18px;
+    font-size: clamp(35px, 4vw, 48px);
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.gym-testimonials-heading > p {
+    font-size: 13px;
+}
+
+.gym-testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.gym-testimonial-card {
+    padding: 35px 28px;
+    border: 1px solid var(--gym-border);
+    background: var(--gym-charcoal);
+    transition: transform var(--gym-transition),
+    border-color var(--gym-transition);
+}
+
+.gym-testimonial-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gym-gold);
+}
+
+.gym-testimonial-stars {
+    margin-bottom: 25px;
+    color: var(--gym-gold);
+    font-size: 16px;
+    letter-spacing: 4px;
+}
+
+.gym-testimonial-review {
+    min-height: 125px;
+    color: var(--gym-white);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.gym-testimonial-divider {
+    height: 1px;
+    margin: 25px 0;
+    background: var(--gym-border);
+}
+
+.gym-testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.gym-testimonial-avatar {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    border: 1px solid var(--gym-gold);
+    border-radius: 50%;
+    color: var(--gym-gold);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.gym-testimonial-author h3 {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.gym-testimonial-author span {
+    color: var(--gym-grey);
+    font-size: 11px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .gym-testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .gym-testimonials-heading h2 {
+        font-size: 35px;
+    }
+
+    .gym-testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gym-testimonial-review {
+        min-height: auto;
+    }
+}

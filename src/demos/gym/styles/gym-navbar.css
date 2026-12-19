@@ -1,0 +1,183 @@
+
+/* ========================================
+   IRONCORE FITNESS - NAVIGATION
+======================================== */
+
+.gym-navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(16, 16, 16, 0.88);
+    backdrop-filter: blur(14px);
+}
+
+.gym-navbar-inner {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.gym-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--gym-white);
+    text-decoration: none;
+}
+
+.gym-logo-mark {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--gym-gold);
+    color: var(--gym-gold);
+    font-family: var(--gym-font-heading);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.gym-logo-text {
+    display: flex;
+    flex-direction: column;
+    font-family: var(--gym-font-heading);
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.gym-logo-text span {
+    color: var(--gym-gold);
+}
+
+.gym-logo-text small {
+    margin-top: 3px;
+    color: var(--gym-grey);
+    font-family: var(--gym-font-body);
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+.gym-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.gym-nav a {
+    position: relative;
+    color: var(--gym-white);
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color var(--gym-transition);
+}
+
+.gym-nav a:hover {
+    color: var(--gym-gold);
+}
+
+.gym-nav-cta {
+    padding: 13px 21px;
+    font-size: 11px;
+}
+
+.gym-menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+    border: 1px solid var(--gym-border);
+    background: transparent;
+    cursor: pointer;
+}
+
+.gym-menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin: 5px 0;
+    background: var(--gym-gold);
+    transition: var(--gym-transition);
+}
+
+@media (max-width: 900px) {
+    .gym-nav {
+        gap: 17px;
+    }
+
+    .gym-nav a {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 768px) {
+    .gym-navbar-inner {
+        min-height: 76px;
+    }
+
+    .gym-nav {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 24px 22px;
+        border-bottom: 1px solid var(--gym-border);
+        background: var(--gym-charcoal);
+    }
+
+    .gym-nav.gym-nav-open {
+        display: flex;
+    }
+
+    .gym-nav a {
+        padding: 15px 0;
+        border-bottom: 1px solid var(--gym-border);
+        font-size: 13px;
+    }
+
+    .gym-nav-cta {
+        margin-left: auto;
+        padding: 11px 14px;
+        font-size: 10px;
+    }
+
+    .gym-menu-toggle {
+        display: block;
+    }
+}
+
+@media (max-width: 420px) {
+    .gym-logo {
+        gap: 7px;
+    }
+
+    .gym-logo-mark {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+    .gym-logo-text {
+        font-size: 14px;
+    }
+
+    .gym-logo-text small {
+        font-size: 7px;
+        letter-spacing: 2px;
+    }
+
+    .gym-nav-cta {
+        padding: 10px;
+        font-size: 9px;
+    }
+}

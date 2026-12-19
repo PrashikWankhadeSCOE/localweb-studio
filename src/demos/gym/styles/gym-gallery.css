@@ -1,0 +1,139 @@
+
+/* ========================================
+   IRONCORE FITNESS - GALLERY
+======================================== */
+
+.gym-gallery {
+    background: #171717;
+}
+
+.gym-gallery-heading {
+    max-width: 650px;
+    margin-bottom: 50px;
+}
+
+.gym-gallery-heading h2 {
+    margin-bottom: 18px;
+    font-size: clamp(35px, 4vw, 48px);
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.gym-gallery-heading p {
+    max-width: 520px;
+    font-size: 13px;
+}
+
+.gym-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 230px;
+    gap: 18px;
+}
+
+.gym-gallery-item {
+    position: relative;
+    overflow: hidden;
+    background: var(--gym-charcoal);
+    cursor: pointer;
+}
+
+.gym-gallery-item.gallery-large {
+    grid-row: span 2;
+}
+
+.gym-gallery-item.gallery-wide {
+    grid-column: span 2;
+}
+
+.gym-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8);
+    transform: scale(1);
+    transition: transform 0.6s ease, filter 0.4s ease;
+}
+
+.gym-gallery-item:hover img {
+    transform: scale(1.07);
+    filter: brightness(0.55);
+}
+
+.gym-gallery-overlay {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 25px 20px;
+    background: linear-gradient(
+            transparent,
+            rgba(16, 16, 16, 0.9)
+    );
+}
+
+.gym-gallery-overlay span {
+    color: var(--gym-gold);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.gym-gallery-overlay h3 {
+    margin: 8px 0 0;
+    font-size: 17px;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+    .gym-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 220px;
+    }
+
+    .gym-gallery-item.gallery-large {
+        grid-row: span 2;
+    }
+
+    .gym-gallery-item.gallery-wide {
+        grid-column: span 1;
+    }
+}
+
+/* Zoom on mouse hover */
+@media (hover: hover) and (pointer: fine) {
+    .gym-gallery-item:hover img {
+        transform: scale(1.08);
+        filter: brightness(0.65);
+    }
+}
+
+/* Touch devices: no hover dependency */
+@media (hover: none) {
+    .gym-gallery-item:active img {
+        transform: scale(1.04);
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .gym-gallery-heading h2 {
+        font-size: 34px;
+    }
+
+    .gym-gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 280px;
+        gap: 15px;
+    }
+
+    .gym-gallery-item.gallery-large,
+    .gym-gallery-item.gallery-wide {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gym-gallery-item img {
+        transition: none;
+    }
+}

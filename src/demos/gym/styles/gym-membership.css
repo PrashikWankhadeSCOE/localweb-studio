@@ -1,0 +1,177 @@
+
+/* ========================================
+   IRONCORE FITNESS - MEMBERSHIP
+======================================== */
+
+.gym-membership {
+    background: var(--gym-black);
+}
+
+.gym-membership-heading {
+    max-width: 650px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.gym-membership-heading h2 {
+    margin-bottom: 18px;
+    font-size: clamp(35px, 4vw, 49px);
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.gym-membership-heading > p {
+    font-size: 14px;
+}
+
+.gym-membership-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+}
+
+.gym-plan-card {
+    position: relative;
+    padding: 38px 30px;
+    border: 1px solid var(--gym-border);
+    background: var(--gym-charcoal);
+    transition: transform var(--gym-transition),
+    border-color var(--gym-transition);
+}
+
+.gym-plan-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gym-gold);
+}
+
+.gym-plan-featured {
+    border-color: var(--gym-gold);
+    background: linear-gradient(
+            145deg,
+            #29251d,
+            var(--gym-charcoal) 65%
+    );
+}
+
+.gym-plan-badge {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    padding: 9px 13px;
+    background: var(--gym-gold);
+    color: var(--gym-black);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.gym-plan-top h3 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.gym-plan-top p {
+    min-height: 42px;
+    font-size: 12px;
+}
+
+.gym-plan-price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 30px 0;
+}
+
+.gym-plan-price strong {
+    color: var(--gym-white);
+    font-family: var(--gym-font-heading);
+    font-size: 34px;
+}
+
+.gym-plan-price span {
+    color: var(--gym-grey);
+    font-size: 11px;
+}
+
+.gym-plan-divider {
+    height: 1px;
+    margin-bottom: 25px;
+    background: var(--gym-border);
+}
+
+.gym-plan-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-height: 185px;
+    margin: 0 0 30px;
+    padding: 0;
+    list-style: none;
+}
+
+.gym-plan-card li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--gym-grey);
+    font-size: 12px;
+}
+
+.gym-plan-card li span {
+    color: var(--gym-gold);
+    font-weight: 800;
+}
+
+.gym-plan-card .gym-btn {
+    width: 100%;
+    font-size: 10px;
+}
+
+.gym-membership-note {
+    margin-top: 35px;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Tablet */
+@media (max-width: 950px) {
+    .gym-membership-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gym-plan-card:last-child {
+        grid-column: 1 / -1;
+        width: calc((100% - 24px) / 2);
+        justify-self: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .gym-membership-heading {
+        margin-bottom: 40px;
+    }
+
+    .gym-membership-heading h2 {
+        font-size: 35px;
+    }
+
+    .gym-membership-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .gym-plan-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .gym-plan-card {
+        padding: 32px 24px;
+    }
+
+    .gym-plan-card ul {
+        min-height: auto;
+    }
+}

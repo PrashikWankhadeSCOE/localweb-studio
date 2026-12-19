@@ -1,0 +1,81 @@
+
+/* ========================================
+   IRONCORE FITNESS - FINAL CTA
+======================================== */
+
+.gym-cta {
+    position: relative;
+    padding: 110px 0;
+    overflow: hidden;
+    background:
+            linear-gradient(
+                    90deg,
+                    rgba(16, 16, 16, 0.98),
+                    rgba(16, 16, 16, 0.88)
+            ),
+            url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=85")
+            center / cover;
+    text-align: center;
+}
+
+.gym-cta-content {
+    position: relative;
+    z-index: 2;
+}
+
+.gym-cta h2 {
+    margin-bottom: 25px;
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1.15;
+}
+
+.gym-cta h2 span {
+    color: var(--gym-gold);
+}
+
+.gym-cta-content > p {
+    max-width: 590px;
+    margin: 0 auto 35px;
+    font-size: 14px;
+}
+
+.gym-cta-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.gym-cta-decoration {
+    position: absolute;
+    right: -30px;
+    bottom: -75px;
+    color: rgba(255, 255, 255, 0.035);
+    font-family: var(--gym-font-heading);
+    font-size: clamp(100px, 18vw, 250px);
+    font-weight: 900;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+@media (max-width: 600px) {
+    .gym-cta {
+        padding: 85px 0;
+    }
+
+    .gym-cta h2 {
+        font-size: 39px;
+        letter-spacing: -1px;
+    }
+
+    .gym-cta-content > p {
+        font-size: 13px;
+    }
+
+    .gym-cta-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
