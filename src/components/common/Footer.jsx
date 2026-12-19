@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 function Footer() {
     return (
         <footer className="footer">
@@ -7,9 +9,9 @@ function Footer() {
 
                     {/* Brand */}
                     <div className="footer__brand">
-                        <a href="/public" className="footer__logo">
+                        <Link to="/" className="footer__logo">
                             LocalWeb<span>Studio</span>
-                        </a>
+                        </Link>
 
                         <p>
                             Websites that help local businesses grow.
@@ -20,27 +22,27 @@ function Footer() {
                     {/* Quick Links */}
                     <div className="footer__column">
                         <h3>Explore</h3>
-                        <a href="/public">Home</a>
-                        <a href="/services">Services</a>
-                        <a href="/projects">Our Work</a>
-                        <a href="/about">About Us</a>
-                        <a href="/contact">Contact</a>
+                        <Link to="/">Home</Link>
+                        <Link to="/services">Services</Link>
+                        <Link to="/projects">Our Work</Link>
+                        <Link to="/about">About Us</Link>
+                        <Link to="/contact">Contact</Link>
                     </div>
 
                     {/* Services */}
                     <div className="footer__column">
                         <h3>Our Services</h3>
-                        <a href="/services">Business Websites</a>
-                        <a href="/services">Restaurant Websites</a>
-                        <a href="/services">Gym Websites</a>
-                        <a href="/services">Salon Websites</a>
+                        <Link to="/services">Business Websites</Link>
+                        <Link to="/services">Restaurant Websites</Link>
+                        <Link to="/services">Gym Websites</Link>
+                        <Link to="/services">Salon Websites</Link>
                     </div>
 
                     {/* Contact */}
                     <div className="footer__column">
                         <h3>Get in Touch</h3>
-                        <a href="/contact">Start a Project</a>
-                        <a href="/contact">Request an Enquiry</a>
+                        <Link to="/contact">Start a Project</Link>
+                        <Link to="/contact">Request an Enquiry</Link>
                         <span>Bhukum, Bhugaon & Pune</span>
                         <span>Contact details coming soon</span>
                     </div>
@@ -54,7 +56,7 @@ function Footer() {
                     </p>
 
                     <div className="footer__legal">
-                        <a href="/privacy-policy">Privacy Policy</a>
+                        <Link to="/privacy-policy">Privacy Policy</Link>
                     </div>
                 </div>
 

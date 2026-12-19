@@ -1,46 +1,38 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
 import Navbar from './components/common/Navbar'
-import Hero from './components/home/Hero'
-import TrustSection from "./components/home/TrustSection.jsx";
-import Services from "./components/home/Services.jsx";
-import Projects from "./components/home/Projects.jsx";
-import WhyChooseUs from './components/home/WhyChooseUs'
-import Process from './components/home/Process'
-import Pricing from './components/home/Pricing'
-import FAQ from './components/home/FAQ'
-import ContactCTA from './components/home/ContactCTA'
 import Footer from './components/common/Footer'
 
+import Home from './pages/Home'
+import ServicesPage from './pages/ServicesPage'
+import ProjectsPage from './pages/ProjectsPage'
+import AboutPage from './pages/AboutPage'
+import ContactPage from './pages/ContactPage'
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage'
+import ScrollToTop from './components/common/ScrollToTop'
+
 import './styles/navbar.css'
-import './styles/hero.css'
-import './styles/trust.css'
-import './styles/services.css'
-import './styles/projects.css'
-import './styles/why.css'
-import './styles/process.css'
-import './styles/pricing.css'
-import './styles/faq.css'
-import './styles/contact-cta.css'
 import './styles/footer.css'
+import './styles/inner-page.css'
 
 function App() {
-  return (
-      <>
-        <Navbar />
+    return (
+        <BrowserRouter>
+            <ScrollToTop />
+            <Navbar />
 
-          <main className="site-main">
-              <Hero />
-              <TrustSection />
-              <Services />
-              <Projects />
-              <WhyChooseUs />
-              <Process />
-              <Pricing />
-              <FAQ />
-              <ContactCTA />
-          </main>
-          <Footer />
-      </>
-  )
+            <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/services" element={<ServicesPage />} />
+                <Route path="/projects" element={<ProjectsPage />} />
+                <Route path="/about" element={<AboutPage />} />
+                <Route path="/contact" element={<ContactPage />} />
+                <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+            </Routes>
+
+            <Footer />
+        </BrowserRouter>
+    )
 }
 
 export default App
