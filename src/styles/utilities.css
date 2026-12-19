@@ -1,0 +1,36 @@
+/* Container */
+.container {
+    width: min(100% - 48px, var(--container-width));
+    margin-inline: auto;
+}
+
+/* Section spacing */
+.section {
+    padding-block: var(--space-4xl);
+}
+
+/* Text alignment */
+.text-center {
+    text-align: center;
+}
+
+/* Flex utilities */
+.flex {
+    display: flex;
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Grid utilities */
+.grid {
+    display: grid;
+}
+
+/* Visibility */
+.hidden {
+    display: none;
+}

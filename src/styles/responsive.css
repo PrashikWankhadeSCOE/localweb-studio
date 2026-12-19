@@ -1,0 +1,131 @@
+/* Tablet and smaller screens */
+@media (max-width: 1023px) {
+    :root {
+        --container-padding: 20px;
+    }
+
+    .section {
+        padding-block: 64px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 767px) {
+    :root {
+        --container-padding: 16px;
+    }
+
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    .section {
+        padding-block: 56px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 374px) {
+    .container {
+        width: calc(100% - 24px);
+    }
+}
+/* Navbar and Hero Responsive Styles */
+
+@media (max-width: 1023px) {
+    .navbar__container {
+        gap: 20px;
+    }
+
+    .navbar__links {
+        gap: 18px;
+    }
+
+    .hero__container {
+        gap: 36px;
+    }
+
+    .hero__visual-card {
+        padding: 36px;
+    }
+}
+
+@media (max-width: 767px) {
+    .navbar__container {
+        min-height: 76px;
+        flex-wrap: wrap;
+        padding-block: 16px;
+    }
+
+    .navbar__links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+
+    .navbar__links a {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .navbar__brand-name {
+        font-size: 21px;
+    }
+
+    .navbar__tagline {
+        font-size: 10px;
+    }
+
+    .navbar__cta {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    .hero__container {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 48px;
+        padding-block: 64px;
+    }
+
+    .hero__content h1 {
+        font-size: clamp(38px, 9vw, 52px);
+        letter-spacing: -1.5px;
+    }
+
+    .hero__description {
+        font-size: 15px;
+    }
+
+    .hero__visual-card {
+        max-width: 100%;
+        min-height: 300px;
+        padding: 32px;
+    }
+
+    .hero__visual-card h2 {
+        font-size: 30px;
+    }
+
+    .hero__trust {
+        align-items: flex-start;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 374px) {
+    .navbar__cta {
+        padding: 9px 10px;
+    }
+
+    .hero__button {
+        width: 100%;
+    }
+
+    .hero__visual-card {
+        padding: 24px;
+    }
+}
