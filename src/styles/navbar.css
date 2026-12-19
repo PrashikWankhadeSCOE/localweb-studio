@@ -76,3 +76,121 @@
     background: var(--color-champagne);
     color: var(--color-midnight);
 }
+
+
+/* Mobile navigation button - hidden on desktop */
+.navbar__toggle {
+    display: none;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid rgba(198, 166, 107, 0.5);
+    border-radius: 8px;
+    background: transparent;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.navbar__toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--color-champagne);
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* Mobile CTA hidden on desktop */
+.navbar__mobile-cta {
+    display: none;
+}
+
+/* Tablet and mobile navigation */
+@media (max-width: 1023px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .navbar__container {
+        min-height: 76px;
+        gap: 16px;
+    }
+
+    .navbar__links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 20px 22px;
+        background: var(--color-midnight);
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .navbar__links--open {
+        display: flex;
+    }
+
+    .navbar__links a {
+        padding: 14px 4px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .navbar__cta {
+        display: none;
+    }
+
+    .navbar__toggle {
+        display: flex;
+        flex-shrink: 0;
+    }
+
+    .navbar__mobile-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 16px;
+        padding: 13px 20px !important;
+        border: 1px solid var(--color-champagne) !important;
+        border-radius: var(--radius-sm);
+        color: var(--color-champagne);
+        font-weight: 600;
+    }
+
+    /* Hamburger animation */
+    .navbar__toggle--active span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .navbar__toggle--active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .navbar__toggle--active span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+    .navbar__container {
+        min-height: 70px;
+    }
+
+    .navbar__brand-name {
+        font-size: 21px;
+    }
+
+    .navbar__tagline {
+        font-size: 9px;
+    }
+}
