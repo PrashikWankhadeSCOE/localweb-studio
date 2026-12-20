@@ -10,6 +10,7 @@ import './styles/restaurant-gallery.css'
 import './styles/restaurant-testimonials.css'
 import './styles/restaurant-reservation.css'
 
+import RestaurantWhatsAppButton from './components/RestaurantWhatsAppButton'
 import RestaurantFooter from './components/RestaurantFooter'
 import RestaurantReservation from './components/RestaurantReservation'
 import RestaurantTestimonials from './components/RestaurantTestimonials'
@@ -37,6 +38,7 @@ function RestaurantDemo() {
                 <RestaurantReservation />
             </main>
             <RestaurantFooter />
+            <RestaurantWhatsAppButton />
         </div>
     )
 }

@@ -1,0 +1,68 @@
+
+/* ========================================
+   THE GRAND TABLE - WHATSAPP BUTTON
+======================================== */
+
+.restaurant-whatsapp-button {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    z-index: 999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    border: 2px solid var(--restaurant-gold);
+    border-radius: 50%;
+
+    background: #25D366;
+    color: #ffffff;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.22);
+
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.restaurant-whatsapp-button svg {
+    width: 29px;
+    height: 29px;
+}
+
+.restaurant-whatsapp-button:hover {
+    transform: translateY(-5px) scale(1.06);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.restaurant-whatsapp-button:focus-visible {
+    outline: 3px solid var(--restaurant-gold-light);
+    outline-offset: 5px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .restaurant-whatsapp-button {
+        right: 18px;
+        bottom: 18px;
+        width: 52px;
+        height: 52px;
+    }
+
+    .restaurant-whatsapp-button svg {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .restaurant-whatsapp-button {
+        transition: none;
+    }
+}
