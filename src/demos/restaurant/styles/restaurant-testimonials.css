@@ -1,0 +1,220 @@
+
+/* ========================================
+   THE GRAND TABLE - TESTIMONIALS
+======================================== */
+
+.restaurant-testimonials {
+    background: var(--restaurant-ivory);
+}
+
+/* Heading */
+
+.restaurant-testimonials-heading {
+    max-width: 650px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.restaurant-testimonials-heading h2 {
+    margin-bottom: 18px;
+    color: var(--restaurant-espresso);
+    font-size: clamp(48px, 6vw, 70px);
+    font-weight: 500;
+    line-height: 1.05;
+}
+
+.restaurant-testimonials-heading h2 span {
+    display: block;
+    color: var(--restaurant-gold);
+    font-style: italic;
+}
+
+.restaurant-testimonials-heading p {
+    max-width: 480px;
+    margin: 0 auto;
+    color: #766b61;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Grid */
+
+.restaurant-testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+}
+
+/* Cards */
+
+.restaurant-testimonial-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 34px 28px;
+
+    border: 1px solid rgba(33, 24, 18, 0.1);
+    background: var(--restaurant-white);
+
+    box-shadow: 0 8px 25px rgba(33, 24, 18, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.restaurant-testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--restaurant-shadow);
+}
+
+.restaurant-testimonial-card.featured {
+    border-color: var(--restaurant-gold);
+    background: var(--restaurant-espresso);
+}
+
+/* Quote */
+
+.restaurant-testimonial-quote {
+    height: 45px;
+    color: var(--restaurant-gold);
+    font-family: var(--restaurant-font-heading);
+    font-size: 75px;
+    line-height: 1;
+}
+
+.restaurant-testimonial-stars {
+    margin: 15px 0 20px;
+    color: var(--restaurant-gold);
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.restaurant-testimonial-text {
+    flex: 1;
+    margin-bottom: 30px;
+    color: #766b61;
+    font-family: var(--restaurant-font-heading);
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.restaurant-testimonial-card.featured
+.restaurant-testimonial-text {
+    color: rgba(247, 241, 232, 0.85);
+}
+
+/* Divider */
+
+.restaurant-testimonial-divider {
+    width: 100%;
+    height: 1px;
+    margin-bottom: 23px;
+    background: rgba(64, 53, 44, 0.12);
+}
+
+.restaurant-testimonial-card.featured
+.restaurant-testimonial-divider {
+    background: rgba(247, 241, 232, 0.18);
+}
+
+/* Author */
+
+.restaurant-testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.restaurant-testimonial-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+
+    border: 1px solid var(--restaurant-gold);
+    border-radius: 50%;
+
+    background: var(--restaurant-cream);
+    color: var(--restaurant-espresso);
+
+    font-family: var(--restaurant-font-heading);
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.restaurant-testimonial-author h3 {
+    margin-bottom: 4px;
+    color: var(--restaurant-espresso);
+    font-family: var(--restaurant-font-body);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.restaurant-testimonial-author span {
+    color: #9a8060;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.restaurant-testimonial-card.featured
+.restaurant-testimonial-author h3 {
+    color: var(--restaurant-ivory);
+}
+
+/* Disclaimer */
+
+.restaurant-testimonial-disclaimer {
+    margin: 35px 0 0;
+    color: #8b7d70;
+    font-size: 10px;
+    text-align: center;
+}
+
+/* Tablet */
+
+@media (max-width: 950px) {
+    .restaurant-testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .restaurant-testimonial-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .restaurant-testimonials-heading {
+        margin-bottom: 40px;
+    }
+
+    .restaurant-testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .restaurant-testimonial-card:last-child {
+        grid-column: auto;
+    }
+
+    .restaurant-testimonial-card {
+        padding: 29px 23px;
+    }
+
+    .restaurant-testimonial-text {
+        font-size: 20px;
+    }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .restaurant-testimonial-card {
+        transition: none;
+    }
+}

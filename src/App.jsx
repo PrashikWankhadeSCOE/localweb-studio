@@ -11,6 +11,7 @@ import ContactPage from './pages/ContactPage'
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage'
 import ScrollToTop from './components/common/ScrollToTop'
 import GymDemo from './demos/gym/GymDemo'
+import RestaurantDemo from './demos/restaurant/RestaurantDemo'
 
 import './styles/navbar.css'
 import './styles/footer.css'
@@ -19,13 +20,14 @@ import './styles/inner-page.css'
 function AppLayout() {
     const { pathname } = useLocation()
 
-    const isGymDemo = pathname.startsWith('/demos/gym')
+    const isDemoPage = pathname.startsWith('/demos/gym') ||
+        pathname.startsWith('/demos/restaurant')
 
     return (
         <>
             <ScrollToTop />
 
-            {!isGymDemo && <Navbar />}
+            {!isDemoPage && <Navbar />}
 
             <Routes>
                 {/* Keep ALL your existing routes here */}
@@ -38,9 +40,10 @@ function AppLayout() {
                 <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
 
                 <Route path="/demos/gym" element={<GymDemo />} />
+                <Route path="/demos/restaurant" element={<RestaurantDemo />} />
             </Routes>
 
-            {!isGymDemo && <Footer />}
+            {!isDemoPage && <Footer />}
         </>
     )
 }

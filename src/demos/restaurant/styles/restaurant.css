@@ -1,0 +1,152 @@
+
+/* ========================================
+   THE GRAND TABLE - DESIGN SYSTEM
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+.restaurant-demo {
+    /* Brand palette */
+    --restaurant-espresso: #211812;
+    --restaurant-dark: #302219;
+    --restaurant-ivory: #f7f1e8;
+    --restaurant-cream: #eee5d8;
+    --restaurant-gold: #c6a66b;
+    --restaurant-gold-light: #dfc18b;
+    --restaurant-taupe: #a99b8b;
+    --restaurant-text: #40352c;
+    --restaurant-white: #ffffff;
+
+    /* Typography */
+    --restaurant-font-heading: 'Cormorant Garamond', serif;
+    --restaurant-font-body: 'Inter', sans-serif;
+
+    /* Layout */
+    --restaurant-container: 1200px;
+    --restaurant-section-space: 105px;
+
+    /* Effects */
+    --restaurant-transition: 0.3s ease;
+    --restaurant-shadow: 0 12px 35px rgba(33, 24, 18, 0.12);
+
+    min-height: 100vh;
+    background: var(--restaurant-ivory);
+    color: var(--restaurant-text);
+    font-family: var(--restaurant-font-body);
+    overflow: hidden;
+}
+
+/* Scoped reset */
+.restaurant-demo *,
+.restaurant-demo *::before,
+.restaurant-demo *::after {
+    box-sizing: border-box;
+}
+
+.restaurant-demo h1,
+.restaurant-demo h2,
+.restaurant-demo h3,
+.restaurant-demo h4,
+.restaurant-demo p {
+    margin-top: 0;
+}
+
+.restaurant-demo h1,
+.restaurant-demo h2,
+.restaurant-demo h3,
+.restaurant-demo h4 {
+    font-family: var(--restaurant-font-heading);
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+/* Reusable container */
+.restaurant-container {
+    width: min(100% - 48px, var(--restaurant-container));
+    margin-inline: auto;
+}
+
+/* Section spacing */
+.restaurant-section {
+    padding-block: var(--restaurant-section-space);
+}
+
+/* Accent text */
+.restaurant-accent {
+    color: var(--restaurant-gold);
+}
+
+/* Eyebrow */
+.restaurant-eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: var(--restaurant-gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* Primary button */
+.restaurant-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 27px;
+
+    border: 1px solid var(--restaurant-gold);
+    border-radius: 2px;
+
+    background: var(--restaurant-gold);
+    color: var(--restaurant-espresso);
+
+    font-family: var(--restaurant-font-body);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    transition: var(--restaurant-transition);
+}
+
+.restaurant-btn:hover {
+    background: transparent;
+    color: var(--restaurant-gold);
+}
+
+/* Outline button */
+.restaurant-btn-outline {
+    background: transparent;
+    color: var(--restaurant-gold);
+}
+
+.restaurant-btn-outline:hover {
+    background: var(--restaurant-gold);
+    color: var(--restaurant-espresso);
+}
+
+/* Responsive foundation */
+@media (max-width: 768px) {
+    .restaurant-demo {
+        --restaurant-section-space: 75px;
+    }
+
+    .restaurant-container {
+        width: min(100% - 36px, var(--restaurant-container));
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .restaurant-demo *,
+    .restaurant-demo *::before,
+    .restaurant-demo *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

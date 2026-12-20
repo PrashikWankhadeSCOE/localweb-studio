@@ -1,0 +1,200 @@
+
+/* ========================================
+   THE GRAND TABLE - FOOTER
+======================================== */
+
+.restaurant-footer {
+    padding-top: 85px;
+    background: var(--restaurant-espresso);
+    color: var(--restaurant-white);
+}
+
+/* Main footer layout */
+
+.restaurant-footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 1.2fr 1.1fr;
+    gap: 55px;
+    padding-bottom: 65px;
+}
+
+/* Brand */
+
+.restaurant-footer-logo {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 24px;
+
+    color: var(--restaurant-white);
+    font-family: var(--restaurant-font-heading);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.restaurant-footer-logo span {
+    color: var(--restaurant-gold);
+    font-family: var(--restaurant-font-body);
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+.restaurant-footer-brand > p {
+    max-width: 310px;
+    color: var(--restaurant-taupe);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.restaurant-footer-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.restaurant-footer-socials a {
+    color: var(--restaurant-gold);
+    font-size: 11px;
+    text-decoration: none;
+    transition: var(--restaurant-transition);
+}
+
+.restaurant-footer-socials a:hover {
+    color: var(--restaurant-white);
+}
+
+/* Footer columns */
+
+.restaurant-footer-column h3 {
+    margin-bottom: 25px;
+    color: var(--restaurant-white);
+    font-family: var(--restaurant-font-heading);
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.restaurant-footer-column ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.restaurant-footer-column li,
+.restaurant-footer-column a {
+    color: var(--restaurant-taupe);
+    font-size: 12px;
+    line-height: 1.7;
+    text-decoration: none;
+}
+
+.restaurant-footer-column a {
+    transition: var(--restaurant-transition);
+}
+
+.restaurant-footer-column a:hover {
+    color: var(--restaurant-gold);
+}
+
+/* Opening hours */
+
+.restaurant-footer-hours li {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.restaurant-footer-hours li span:last-child {
+    color: var(--restaurant-gold);
+}
+
+.restaurant-footer-note {
+    margin-top: 17px;
+    color: var(--restaurant-taupe);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* Contact */
+
+.restaurant-footer-contact {
+    gap: 12px !important;
+}
+
+.restaurant-footer-reserve {
+    display: inline-block;
+    margin-top: 24px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid var(--restaurant-gold);
+    color: var(--restaurant-gold) !important;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+/* Bottom bar */
+
+.restaurant-footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-block: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.restaurant-footer-bottom p {
+    margin: 0;
+    color: var(--restaurant-taupe);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+    .restaurant-footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px 55px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+    .restaurant-footer {
+        padding-top: 65px;
+    }
+
+    .restaurant-footer-main {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-bottom: 45px;
+    }
+
+    .restaurant-footer-brand > p {
+        max-width: 100%;
+    }
+
+    .restaurant-footer-column h3 {
+        margin-bottom: 18px;
+    }
+
+    .restaurant-footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding-block: 22px;
+    }
+}
