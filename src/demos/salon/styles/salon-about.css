@@ -1,0 +1,257 @@
+
+/* ========================================
+   AURA STUDIO - ABOUT SECTION
+======================================== */
+
+.salon-about {
+    background: var(--salon-ivory);
+}
+
+.salon-about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 90px;
+}
+
+/* Image composition */
+
+.salon-about-images {
+    position: relative;
+    min-height: 590px;
+}
+
+.salon-about-image-main {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 78%;
+    height: 490px;
+
+    overflow: hidden;
+}
+
+.salon-about-image-main img,
+.salon-about-image-small img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.salon-about-image-main:hover img,
+.salon-about-image-small:hover img {
+    transform: scale(1.04);
+}
+
+.salon-about-image-small {
+    position: absolute;
+    right: 0;
+    bottom: 15px;
+
+    width: 48%;
+    height: 270px;
+
+    overflow: hidden;
+    border: 8px solid var(--salon-ivory);
+}
+
+/* Image caption */
+
+.salon-about-image-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    padding: 13px 20px;
+
+    background: var(--salon-gold);
+    color: var(--salon-espresso);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Content */
+
+.salon-about-content {
+    padding-block: 25px;
+}
+
+.salon-about-content h2 {
+    margin-bottom: 24px;
+
+    color: var(--salon-espresso);
+    font-size: clamp(42px, 4.5vw, 62px);
+    font-weight: 500;
+    line-height: 1.05;
+}
+
+.salon-about-content h2 span {
+    display: block;
+    color: var(--salon-gold);
+    font-style: italic;
+}
+
+.salon-about-intro {
+    margin-bottom: 15px;
+
+    color: var(--salon-espresso);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+.salon-about-description {
+    margin-bottom: 30px;
+
+    color: var(--salon-taupe);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* Brand values */
+
+.salon-about-values {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-bottom: 32px;
+}
+
+.salon-about-value {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.salon-about-value-number {
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid var(--salon-gold);
+    border-radius: 50%;
+
+    color: var(--salon-gold);
+    font-family: var(--salon-font-heading);
+    font-size: 15px;
+}
+
+.salon-about-value h3 {
+    margin-bottom: 5px;
+
+    color: var(--salon-espresso);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.salon-about-value p {
+    margin-bottom: 0;
+
+    color: var(--salon-taupe);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.salon-about-btn {
+    margin-top: 5px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 950px) {
+    .salon-about-grid {
+        gap: 45px;
+    }
+
+    .salon-about-images {
+        min-height: 500px;
+    }
+
+    .salon-about-image-main {
+        height: 420px;
+    }
+
+    .salon-about-image-small {
+        height: 220px;
+    }
+
+    .salon-about-content h2 {
+        font-size: 48px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 700px) {
+    .salon-about-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .salon-about-images {
+        min-height: 430px;
+        max-width: 540px;
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    .salon-about-image-main {
+        width: 82%;
+        height: 350px;
+    }
+
+    .salon-about-image-small {
+        width: 48%;
+        height: 185px;
+        border-width: 6px;
+    }
+
+    .salon-about-content {
+        padding-block: 0;
+    }
+
+    .salon-about-content h2 {
+        font-size: 48px;
+    }
+
+    .salon-about-intro {
+        font-size: 13px;
+    }
+
+    .salon-about-value h3 {
+        font-size: 19px;
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 400px) {
+    .salon-about-images {
+        min-height: 360px;
+    }
+
+    .salon-about-image-main {
+        height: 300px;
+    }
+
+    .salon-about-image-small {
+        height: 155px;
+    }
+
+    .salon-about-content h2 {
+        font-size: 42px;
+    }
+}

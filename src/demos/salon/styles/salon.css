@@ -1,0 +1,162 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ========================================
+   AURA STUDIO - DESIGN SYSTEM
+======================================== */
+
+.salon-demo {
+    /* Brand colours */
+    --salon-ivory: #F6F1E9;
+    --salon-beige: #D8C6AC;
+    --salon-gold: #C6A66B;
+    --salon-espresso: #30251E;
+    --salon-taupe: #89796B;
+    --salon-white: #FFFFFF;
+    --salon-soft-white: #FCFAF6;
+    --salon-border: #E6DED3;
+
+    /* Typography */
+    --salon-font-heading: 'Cormorant Garamond', serif;
+    --salon-font-body: 'Inter', sans-serif;
+
+    /* Layout */
+    --salon-container: 1200px;
+    --salon-section-space: 105px;
+
+    /* Effects */
+    --salon-transition: 0.3s ease;
+    --salon-shadow: 0 12px 35px rgba(48, 37, 30, 0.10);
+
+    min-height: 100vh;
+    background: var(--salon-ivory);
+    color: var(--salon-espresso);
+    font-family: var(--salon-font-body);
+    overflow: hidden;
+}
+
+/* Scoped reset */
+
+.salon-demo *,
+.salon-demo *::before,
+.salon-demo *::after {
+    box-sizing: border-box;
+}
+
+.salon-demo h1,
+.salon-demo h2,
+.salon-demo h3,
+.salon-demo h4,
+.salon-demo p {
+    margin-top: 0;
+}
+
+.salon-demo h1,
+.salon-demo h2,
+.salon-demo h3,
+.salon-demo h4 {
+    font-family: var(--salon-font-heading);
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+/* Container */
+
+.salon-container {
+    width: min(100% - 48px, var(--salon-container));
+    margin-inline: auto;
+}
+
+/* Section spacing */
+
+.salon-section {
+    padding-block: var(--salon-section-space);
+}
+
+/* Accent */
+
+.salon-accent {
+    color: var(--salon-gold);
+}
+
+/* Eyebrow text */
+
+.salon-eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+
+    color: var(--salon-gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* Primary button */
+
+.salon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 15px 27px;
+
+    border: 1px solid var(--salon-gold);
+    border-radius: 3px;
+
+    background: var(--salon-gold);
+    color: var(--salon-espresso);
+
+    font-family: var(--salon-font-body);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    transition: var(--salon-transition);
+}
+
+.salon-btn:hover {
+    background: transparent;
+    color: var(--salon-espresso);
+}
+
+/* Outline button */
+
+.salon-btn-outline {
+    background: transparent;
+    color: var(--salon-espresso);
+}
+
+.salon-btn-outline:hover {
+    background: var(--salon-gold);
+    color: var(--salon-espresso);
+}
+
+/* Responsive foundation */
+
+@media (max-width: 768px) {
+    .salon-demo {
+        --salon-section-space: 75px;
+    }
+
+    .salon-container {
+        width: min(100% - 36px, var(--salon-container));
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .salon-demo *,
+    .salon-demo *::before,
+    .salon-demo *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

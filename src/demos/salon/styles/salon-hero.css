@@ -1,0 +1,253 @@
+
+/* ========================================
+   AURA STUDIO - HERO SECTION
+======================================== */
+
+.salon-hero {
+    position: relative;
+    min-height: 680px;
+    height: calc(100vh - 88px);
+    max-height: 850px;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+    background: var(--salon-espresso);
+    color: var(--salon-white);
+}
+
+/* Background image */
+
+.salon-hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.salon-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+    filter: brightness(1.05) saturate(1.04);
+}
+
+.salon-hero-overlay {
+    background: linear-gradient(
+            90deg,
+            rgba(48, 29, 19, 0.82) 0%,
+            rgba(48, 29, 19, 0.48) 40%,
+            rgba(48, 29, 19, 0.12) 72%,
+            rgba(48, 29, 19, 0.03) 100%
+    );
+}
+
+/* Content */
+
+.salon-hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 55px;
+    padding-bottom: 75px;
+}
+
+/* Eyebrow */
+
+.salon-hero-eyebrow {
+    display: inline-block;
+    margin-bottom: 27px;
+
+    color: var(--salon-gold);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+/* Heading */
+
+.salon-hero h1 {
+    max-width: 750px;
+    margin-bottom: 25px;
+
+    color: var(--salon-white);
+    font-family: var(--salon-font-heading);
+    font-size: clamp(65px, 8vw, 108px);
+    font-weight: 500;
+    line-height: 0.98;
+    letter-spacing: -2px;
+}
+
+.salon-hero h1 span {
+    display: block;
+    color: var(--salon-gold);
+    font-style: italic;
+}
+
+/* Description */
+
+.salon-hero-content > p {
+    max-width: 510px;
+    margin-bottom: 35px;
+
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+/* Actions */
+
+.salon-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.salon-hero-primary {
+    background: var(--salon-gold);
+    color: var(--salon-espresso);
+}
+
+.salon-hero-primary:hover {
+    border-color: var(--salon-white);
+    color: var(--salon-white);
+}
+
+.salon-hero-secondary {
+    border-color: rgba(255, 255, 255, 0.65);
+    background: transparent;
+    color: var(--salon-white);
+}
+
+.salon-hero-secondary:hover {
+    border-color: var(--salon-gold);
+    background: var(--salon-gold);
+    color: var(--salon-espresso);
+}
+
+/* Bottom labels */
+
+.salon-hero-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 24px;
+
+    display: flex;
+    gap: 35px;
+
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.salon-hero-bottom span {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+    .salon-hero {
+        height: 720px;
+        min-height: 600px;
+    }
+
+    .salon-hero h1 {
+        font-size: clamp(65px, 10vw, 90px);
+    }
+
+    .salon-hero-overlay {
+        background:
+                linear-gradient(
+                        90deg,
+                        rgba(35, 26, 20, 0.85),
+                        rgba(35, 26, 20, 0.4)
+                );
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+    .salon-hero {
+        min-height: 650px;
+        height: calc(100svh - 70px);
+        max-height: 780px;
+    }
+
+    .salon-hero-image img {
+        object-position: 58% center;
+    }
+
+    .salon-hero-overlay {
+        background:
+                linear-gradient(
+                        90deg,
+                        rgba(35, 26, 20, 0.82),
+                        rgba(35, 26, 20, 0.52)
+                );
+    }
+
+    .salon-hero-content {
+        padding-top: 40px;
+        padding-bottom: 95px;
+    }
+
+    .salon-hero-eyebrow {
+        margin-bottom: 22px;
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .salon-hero h1 {
+        margin-bottom: 22px;
+        font-size: clamp(55px, 13vw, 76px);
+        letter-spacing: -1px;
+    }
+
+    .salon-hero-content > p {
+        max-width: 100%;
+        font-size: 12px;
+    }
+
+    .salon-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .salon-hero-actions .salon-btn {
+        width: 100%;
+    }
+
+    .salon-hero-bottom {
+        left: 18px;
+        right: 18px;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .salon-hero-bottom span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .salon-hero *,
+    .salon-hero *::before,
+    .salon-hero *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

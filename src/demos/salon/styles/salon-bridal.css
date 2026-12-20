@@ -1,0 +1,373 @@
+
+/* ========================================
+   AURA STUDIO - BRIDAL EXPERIENCE
+======================================== */
+
+.salon-bridal {
+    padding-bottom: 0;
+    background: var(--salon-ivory);
+}
+
+/* Bridal introduction */
+
+.salon-bridal-intro {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    align-items: center;
+    gap: 85px;
+}
+
+/* Image */
+
+.salon-bridal-image {
+    position: relative;
+    height: 650px;
+    overflow: hidden;
+}
+
+.salon-bridal-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.7s ease;
+}
+
+.salon-bridal-image:hover img {
+    transform: scale(1.04);
+}
+
+.salon-bridal-image-label {
+    position: absolute;
+    left: 0;
+    bottom: 35px;
+
+    padding: 15px 24px;
+    background: var(--salon-gold);
+    color: var(--salon-espresso);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Content */
+
+.salon-bridal-content h2 {
+    margin-bottom: 24px;
+
+    color: var(--salon-espresso);
+    font-size: clamp(43px, 5vw, 65px);
+    font-weight: 500;
+    line-height: 1.02;
+}
+
+.salon-bridal-content h2 span,
+.salon-bridal-packages-heading h2 span {
+    display: block;
+    color: var(--salon-gold);
+    font-style: italic;
+}
+
+.salon-bridal-content > p {
+    margin-bottom: 32px;
+
+    color: var(--salon-taupe);
+    font-size: 12px;
+    line-height: 1.95;
+}
+
+/* Bridal services */
+
+.salon-bridal-services {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 35px;
+}
+
+.salon-bridal-service {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.salon-bridal-service > span {
+    flex-shrink: 0;
+
+    color: var(--salon-gold);
+    font-family: var(--salon-font-heading);
+    font-size: 24px;
+    line-height: 1;
+}
+
+.salon-bridal-service h3 {
+    margin-bottom: 6px;
+
+    color: var(--salon-espresso);
+    font-size: 22px;
+}
+
+.salon-bridal-service p {
+    margin-bottom: 0;
+
+    color: var(--salon-taupe);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   BRIDAL PACKAGES
+======================================== */
+
+.salon-bridal-packages {
+    margin-top: 110px;
+    padding-block: 100px;
+
+    background: var(--salon-espresso);
+}
+
+/* Package heading */
+
+.salon-bridal-packages-heading {
+    max-width: 650px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.salon-bridal-packages-heading .salon-eyebrow {
+    color: var(--salon-gold);
+}
+
+.salon-bridal-packages-heading h2 {
+    margin-bottom: 18px;
+
+    color: var(--salon-white);
+    font-size: clamp(43px, 5vw, 60px);
+    font-weight: 500;
+}
+
+.salon-bridal-packages-heading > p {
+    color: var(--salon-beige);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* Package cards */
+
+.salon-bridal-packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 22px;
+}
+
+.salon-bridal-package {
+    display: flex;
+    flex-direction: column;
+
+    padding: 38px 30px;
+
+    border: 1px solid rgba(198, 166, 107, 0.3);
+    background: rgba(255, 255, 255, 0.035);
+
+    transition: var(--salon-transition);
+}
+
+.salon-bridal-package:hover {
+    transform: translateY(-7px);
+    border-color: var(--salon-gold);
+}
+
+.salon-bridal-package-featured {
+    background: var(--salon-ivory);
+    border-color: var(--salon-gold);
+}
+
+/* Package typography */
+
+.salon-bridal-package-subtitle {
+    margin-bottom: 15px;
+
+    color: var(--salon-gold);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.salon-bridal-package h3 {
+    margin-bottom: 12px;
+
+    color: var(--salon-white);
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.salon-bridal-package-featured h3 {
+    color: var(--salon-espresso);
+}
+
+.salon-bridal-package-description {
+    min-height: 55px;
+    margin-bottom: 22px;
+
+    color: var(--salon-beige);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.salon-bridal-package-featured .salon-bridal-package-description {
+    color: var(--salon-taupe);
+}
+
+/* Divider */
+
+.salon-bridal-package-divider {
+    width: 100%;
+    height: 1px;
+    margin-bottom: 24px;
+
+    background: rgba(198, 166, 107, 0.35);
+}
+
+/* Package features */
+
+.salon-bridal-package ul {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+
+    margin: 0 0 30px;
+    padding: 0;
+
+    list-style: none;
+}
+
+.salon-bridal-package li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    color: var(--salon-beige);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.salon-bridal-package-featured li {
+    color: var(--salon-taupe);
+}
+
+.salon-bridal-package li span {
+    color: var(--salon-gold);
+}
+
+/* Package enquiry link */
+
+.salon-bridal-package-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-top: auto;
+    padding-top: 18px;
+
+    border-top: 1px solid rgba(198, 166, 107, 0.35);
+
+    color: var(--salon-gold);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.salon-bridal-package-link span {
+    font-size: 17px;
+    transition: transform var(--salon-transition);
+}
+
+.salon-bridal-package-link:hover span {
+    transform: translateX(5px);
+}
+
+.salon-bridal-disclaimer {
+    margin: 30px 0 0;
+
+    color: var(--salon-beige);
+    font-size: 10px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 950px) {
+    .salon-bridal-intro {
+        gap: 45px;
+    }
+
+    .salon-bridal-image {
+        height: 550px;
+    }
+
+    .salon-bridal-packages-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .salon-bridal-package-featured {
+        grid-column: 1 / -1;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 650px) {
+    .salon-bridal-intro {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .salon-bridal-image {
+        height: 470px;
+    }
+
+    .salon-bridal-content h2 {
+        font-size: 47px;
+    }
+
+    .salon-bridal-packages {
+        margin-top: 75px;
+        padding-block: 75px;
+    }
+
+    .salon-bridal-packages-heading {
+        margin-bottom: 35px;
+    }
+
+    .salon-bridal-packages-heading h2 {
+        font-size: 44px;
+    }
+
+    .salon-bridal-packages-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .salon-bridal-package-featured {
+        grid-column: auto;
+    }
+
+    .salon-bridal-package {
+        padding: 30px 24px;
+    }
+
+    .salon-bridal-package-description {
+        min-height: auto;
+    }
+}

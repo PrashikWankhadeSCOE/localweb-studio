@@ -1,0 +1,241 @@
+
+/* ========================================
+   AURA STUDIO - PREMIUM NAVIGATION
+======================================== */
+
+.salon-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    background: rgba(246, 241, 233, 0.96);
+    border-bottom: 1px solid rgba(137, 121, 107, 0.18);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.salon-navbar-inner {
+    min-height: 88px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Brand */
+
+.salon-navbar-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+
+    color: var(--salon-espresso);
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.salon-brand-name {
+    font-family: var(--salon-font-heading);
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    line-height: 0.95;
+}
+
+.salon-brand-subtitle {
+    color: var(--salon-gold);
+    font-family: var(--salon-font-body);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 5px;
+}
+
+/* Navigation links */
+
+.salon-navbar-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 29px;
+}
+
+.salon-navbar-links > a:not(.salon-btn) {
+    position: relative;
+
+    color: var(--salon-espresso);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+
+    transition: var(--salon-transition);
+}
+
+.salon-navbar-links > a:not(.salon-btn)::after {
+    content: '';
+
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 1px;
+
+    background: var(--salon-gold);
+    transition: width var(--salon-transition);
+}
+
+.salon-navbar-links > a:not(.salon-btn):hover {
+    color: var(--salon-gold);
+}
+
+.salon-navbar-links > a:not(.salon-btn):hover::after {
+    width: 100%;
+}
+
+/* Appointment button */
+
+.salon-navbar-book-btn {
+    flex-shrink: 0;
+    padding: 13px 20px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* Mobile appointment button hidden on desktop */
+
+.salon-mobile-book-btn {
+    display: none !important;
+}
+
+/* Hamburger */
+
+.salon-navbar-toggle {
+    display: none;
+
+    width: 43px;
+    height: 43px;
+
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+
+    border: 1px solid var(--salon-gold);
+    border-radius: 3px;
+
+    background: transparent;
+    cursor: pointer;
+}
+
+.salon-navbar-toggle span {
+    width: 20px;
+    height: 1.5px;
+
+    background: var(--salon-espresso);
+    transition: var(--salon-transition);
+}
+
+/* ========================================
+   TABLET & MOBILE
+======================================== */
+
+@media (max-width: 950px) {
+
+    .salon-navbar-inner {
+        min-height: 76px;
+    }
+
+    .salon-navbar-book-btn {
+        display: none;
+    }
+
+    .salon-navbar-toggle {
+        display: flex;
+    }
+
+    .salon-navbar-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        display: flex;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+
+        padding: 12px 24px 25px;
+
+        background: var(--salon-ivory);
+        border-bottom: 1px solid var(--salon-border);
+        box-shadow: 0 15px 25px rgba(48, 37, 30, 0.09);
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+
+        transition: var(--salon-transition);
+    }
+
+    .salon-navbar-links-open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .salon-navbar-links > a:not(.salon-btn) {
+        padding: 15px 0;
+        border-bottom: 1px solid var(--salon-border);
+        font-size: 12px;
+    }
+
+    .salon-navbar-links > a:not(.salon-btn)::after {
+        display: none;
+    }
+
+    .salon-mobile-book-btn {
+        display: inline-flex !important;
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    /* Hamburger animation */
+
+    .salon-navbar-toggle-active span:nth-child(1) {
+        transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .salon-navbar-toggle-active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .salon-navbar-toggle-active span:nth-child(3) {
+        transform: translateY(-7.5px) rotate(-45deg);
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 480px) {
+    .salon-navbar-inner {
+        min-height: 70px;
+    }
+
+    .salon-brand-name {
+        font-size: 30px;
+    }
+
+    .salon-brand-subtitle {
+        font-size: 8px;
+    }
+
+    .salon-navbar-links {
+        padding-inline: 18px;
+    }
+}

@@ -1,0 +1,219 @@
+
+.salon-footer {
+    background: var(--salon-espresso);
+    color: var(--salon-white);
+    padding: 85px 0 25px;
+}
+
+.salon-footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 1fr 1.2fr;
+    gap: 45px;
+    padding-bottom: 65px;
+}
+
+.salon-footer-logo {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    color: var(--salon-white);
+    font-family: var(--salon-font-heading);
+    font-size: 2.5rem;
+    font-weight: 600;
+    letter-spacing: 5px;
+    line-height: 0.9;
+    text-decoration: none;
+}
+
+.salon-footer-logo span {
+    color: var(--salon-gold);
+    font-family: var(--salon-font-body);
+    font-size: 0.65rem;
+    letter-spacing: 6px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.salon-footer-tagline {
+    color: var(--salon-gold);
+    font-size: 0.76rem;
+    letter-spacing: 1px;
+    margin: 25px 0 15px;
+}
+
+.salon-footer-description {
+    max-width: 290px;
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 0.8rem;
+    line-height: 1.9;
+}
+
+.salon-footer-column h4 {
+    color: var(--salon-white);
+    font-family: var(--salon-font-heading);
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.salon-footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.salon-footer-column ul li {
+    margin-bottom: 14px;
+}
+
+.salon-footer-column ul li a {
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 0.78rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.salon-footer-column ul li a:hover {
+    color: var(--salon-gold);
+}
+
+.salon-footer-contact-item {
+    margin-bottom: 23px;
+}
+
+.salon-footer-contact-item span {
+    display: block;
+    color: var(--salon-gold);
+    font-size: 0.63rem;
+    letter-spacing: 1.8px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.salon-footer-contact-item p,
+.salon-footer-contact-item a {
+    display: block;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.78rem;
+    line-height: 1.7;
+    text-decoration: none;
+}
+
+.salon-footer-contact-item a:hover {
+    color: var(--salon-gold);
+}
+
+.salon-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.salon-footer-bottom p,
+.salon-footer-bottom a,
+.salon-footer-bottom span {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 0.7rem;
+    text-decoration: none;
+}
+
+.salon-footer-bottom a:hover {
+    color: var(--salon-gold);
+}
+
+@media (max-width: 1000px) {
+    .salon-footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .salon-footer {
+        padding: 65px 0 25px;
+    }
+
+    .salon-footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 38px 20px;
+        padding-bottom: 40px;
+    }
+
+    .salon-footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .salon-footer-contact {
+        grid-column: 1 / -1;
+    }
+
+    .salon-footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 13px;
+    }
+
+    .salon-footer-column h4 {
+        font-size: 1.25rem;
+        margin-bottom: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .salon-footer-column ul li a,
+    .salon-footer-contact-item a,
+    .salon-footer-bottom a {
+        transition: none;
+    }
+}
+
+.salon-footer-social {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 22px;
+}
+
+.salon-social-icon {
+    width: 37px;
+    height: 37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(198, 166, 107, 0.45);
+    border-radius: 50%;
+    color: var(--salon-gold);
+    transition: all 0.3s ease;
+}
+
+.salon-social-icon svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.salon-social-icon:hover {
+    background: var(--salon-gold);
+    border-color: var(--salon-gold);
+    color: var(--salon-espresso);
+    transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .salon-social-icon {
+        transition: none;
+    }
+}
+.salon-footer-social {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 22px;
+}

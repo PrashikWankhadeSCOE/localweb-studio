@@ -1,0 +1,208 @@
+
+/* ========================================
+   AURA STUDIO - STYLISTS SECTION
+======================================== */
+
+.salon-stylists {
+    background: var(--salon-soft-white);
+}
+
+/* Heading */
+
+.salon-stylists-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.salon-stylists-heading h2 {
+    margin-bottom: 18px;
+
+    color: var(--salon-espresso);
+    font-size: clamp(44px, 5vw, 62px);
+    font-weight: 500;
+    line-height: 1.05;
+}
+
+.salon-stylists-heading h2 span {
+    display: block;
+    color: var(--salon-gold);
+    font-style: italic;
+}
+
+.salon-stylists-heading > p {
+    max-width: 520px;
+    margin: 0 auto;
+
+    color: var(--salon-taupe);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* Grid */
+
+.salon-stylists-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* Card */
+
+.salon-stylist-card {
+    min-width: 0;
+    background: var(--salon-ivory);
+    border: 1px solid var(--salon-border);
+
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.salon-stylist-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--salon-shadow);
+}
+
+/* Image */
+
+.salon-stylist-image {
+    position: relative;
+    height: 380px;
+    overflow: hidden;
+}
+
+.salon-stylist-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    transition: transform 0.6s ease;
+}
+
+.salon-stylist-card:hover .salon-stylist-image img {
+    transform: scale(1.05);
+}
+
+.salon-stylist-number {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    background: var(--salon-ivory);
+    color: var(--salon-espresso);
+
+    font-family: var(--salon-font-heading);
+    font-size: 16px;
+}
+
+/* Content */
+
+.salon-stylist-content {
+    padding: 27px 25px 30px;
+}
+
+.salon-stylist-speciality {
+    display: inline-block;
+    margin-bottom: 13px;
+
+    color: var(--salon-gold);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.salon-stylist-content h3 {
+    margin-bottom: 5px;
+
+    color: var(--salon-espresso);
+    font-size: 29px;
+    font-weight: 600;
+}
+
+.salon-stylist-content h4 {
+    margin-bottom: 15px;
+
+    color: var(--salon-taupe);
+    font-family: var(--salon-font-body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.salon-stylist-content p {
+    margin-bottom: 0;
+
+    color: var(--salon-taupe);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+/* Disclaimer */
+
+.salon-stylists-disclaimer {
+    margin-top: 30px;
+    color: var(--salon-taupe);
+    font-size: 10px;
+    text-align: center;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+    .salon-stylists-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .salon-stylist-image {
+        height: 330px;
+    }
+
+    .salon-stylist-card:last-child {
+        grid-column: 1 / -1;
+        width: calc(50% - 12.5px);
+        justify-self: center;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+    .salon-stylists-heading {
+        margin-bottom: 35px;
+    }
+
+    .salon-stylists-heading h2 {
+        font-size: 44px;
+    }
+
+    .salon-stylists-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .salon-stylist-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .salon-stylist-image {
+        height: 360px;
+    }
+
+    .salon-stylist-content {
+        padding: 24px 22px 27px;
+    }
+}
