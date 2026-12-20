@@ -6,10 +6,12 @@ function ProjectsPage() {
         {
             name: 'IronCore Fitness',
             category: 'Gym & Fitness',
-            type: '01 / GYM & FITNESS WEBSITE CONCEPT',
+            type: '01 / GYM & FITNESS WEBSITE DEMO',
             description:
                 'A bold digital experience designed to help a fitness studio showcase its training programs, facilities and membership opportunities.',
             theme: 'fitness',
+            image: '/images/projects/gym.png',
+            demoPath: '/demos/gym',
             previewLabel: 'NO EXCUSES. JUST PROGRESS.',
             previewHeadline: ['BUILD YOUR', 'STRONGER SELF.'],
             previewButton: 'START TRAINING',
@@ -22,10 +24,12 @@ function ProjectsPage() {
         {
             name: 'The Grand Table',
             category: 'Restaurant',
-            type: '02 / RESTAURANT WEBSITE CONCEPT',
+            type: '02 / RESTAURANT WEBSITE DEMO',
             description:
                 'An elegant restaurant experience that highlights the menu, dining atmosphere and helps customers discover the perfect place to dine.',
             theme: 'restaurant',
+            image: '/images/projects/restaurant.png',
+            demoPath: '/demos/restaurant',
             previewLabel: 'AN EXPERIENCE TO REMEMBER',
             previewHeadline: ['GOOD FOOD.', 'BEAUTIFUL MOMENTS.'],
             previewButton: 'EXPLORE OUR MENU',
@@ -38,10 +42,12 @@ function ProjectsPage() {
         {
             name: 'Aura Studio',
             category: 'Salon & Beauty',
-            type: '03 / SALON & BEAUTY WEBSITE CONCEPT',
+            type: '03 / SALON & BEAUTY WEBSITE DEMO',
             description:
                 'A refined digital presence created to present beauty services, showcase expertise and encourage appointment enquiries.',
             theme: 'salon',
+            image: '/images/projects/salon.png',
+            demoPath: '/demos/salon',
             previewLabel: 'BEAUTY IN EVERY DETAIL',
             previewHeadline: ['DISCOVER YOUR', 'NATURAL GLOW.'],
             previewButton: 'EXPLORE SERVICES',
@@ -127,11 +133,12 @@ function ProjectsPage() {
                     <div className="featured-projects__heading">
                         <span>SELECTED WORK</span>
 
-                        <h2>Concepts Made to Inspire</h2>
+                        <h2>Our Featured Projects</h2>
 
                         <p>
-                            Explore our creative website concepts, each designed
-                            around the unique identity and goals of a business.
+                            Explore our website demos, created for different business
+                            industries. Each project showcases our approach to thoughtful
+                            design, engaging experiences and business-focused solutions.
                         </p>
                     </div>
 
@@ -151,40 +158,11 @@ function ProjectsPage() {
                                 <div
                                     className={`featured-project__preview featured-project__preview--${project.theme}`}
                                 >
-                                    <div className="project-browser">
-
-                                        <div className="project-browser__top">
-                                            <span>
-                                                {project.name.toUpperCase()}
-                                            </span>
-
-                                            <span>
-                                                {project.category.toUpperCase()}
-                                            </span>
-                                        </div>
-
-                                        <div className="project-browser__hero">
-
-                                            <span>
-                                                {project.previewLabel}
-                                            </span>
-
-                                            <h3>
-                                                {project.previewHeadline.map(
-                                                    (line) => (
-                                                        <span key={line}>
-                                                            {line}
-                                                        </span>
-                                                    )
-                                                )}
-                                            </h3>
-
-                                            <span className="project-browser__button">
-                                                {project.previewButton}
-                                            </span>
-
-                                        </div>
-                                    </div>
+                                    <img
+                                        src={project.image}
+                                        alt={`${project.name} website homepage`}
+                                        className="featured-project__image"
+                                    />
                                 </div>
 
                                 {/* Project Information */}
@@ -204,9 +182,12 @@ function ProjectsPage() {
                                         ))}
                                     </div>
 
-                                    <span className="featured-project__coming">
-                                        DEMO COMING SOON
-                                    </span>
+                                    <Link
+                                        to={project.demoPath}
+                                        className="featured-project__coming"
+                                    >
+                                        VIEW LIVE DEMO <span>↗</span>
+                                    </Link>
 
                                 </div>
 

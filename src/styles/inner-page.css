@@ -1972,15 +1972,31 @@
 /* Demo status */
 
 .featured-project__coming {
-    display: inline-block;
-    padding-bottom: 6px;
-    border-bottom: 1px solid var(--color-champagne);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
     color: var(--color-midnight);
-    font-size: 0.75rem;
+    font-size: 0.82rem;
     font-weight: 800;
     letter-spacing: 1px;
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-champagne);
+    padding-bottom: 8px;
+    transition: color 0.3s ease;
 }
 
+.featured-project__coming:hover {
+    color: var(--color-champagne);
+}
+
+.featured-project__coming span {
+    transition: transform 0.3s ease;
+}
+
+.featured-project__coming:hover span {
+    transform: translate(3px, -3px);
+}
 /* Tablet */
 
 @media (max-width: 900px) {
@@ -2224,4 +2240,46 @@
     .projects-final-cta__button {
         transition: none;
     }
+}
+/* Project Screenshot Preview */
+
+.featured-project__preview {
+    padding: 6px !important;
+    overflow: hidden;
+    border: none;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+/* Individual project frame colours */
+
+.featured-project__preview--fitness {
+    background: #1B1B1B;
+}
+
+.featured-project__preview--restaurant {
+    background: #302219;
+}
+
+.featured-project__preview--salon {
+    background: #D8C6AC;
+}
+
+/* Screenshot image */
+
+.featured-project__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    transform: scale(1);
+    transition: transform 0.4s ease;
+}
+
+/* Hover animation */
+
+.featured-project:hover .featured-project__image {
+    transform: scale(1.025);
 }
